@@ -40,13 +40,7 @@ AI-native developer tooling — things that make codebases legible, teams faster
 
 ---
 
-### `$ ./connect.sh`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/your-handle)
-
----
 
 <div align="center">
 
