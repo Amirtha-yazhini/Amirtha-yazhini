@@ -48,6 +48,6 @@ AI-native developer tooling — things that make codebases legible, teams faster
 // still figuring it out. that's what makes it fun.
 ```
 
-![Profile views](https://komarev.com/ghpvc/?username=Amirtha-yazhini&color=blueviolet&style=flat&label=profile+views)
+
 
 </div>
