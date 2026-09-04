@@ -34,19 +34,6 @@ I'm not great at everything yet, and that's kind of the point. I'm genuinely cur
 
 ---
 
-### `$ cat ./currently_building.txt`
-
-AI-native developer tooling — things that make codebases legible, teams faster, and the shell smarter. If it involves LLMs, distributed async pipelines, or squeezing serious capability out of a bash script, I'm probably interested.
-
----
-
-
-
-<div align="center">
-
-```
-// still figuring it out. that's what makes it fun.
-```
 
 
 
